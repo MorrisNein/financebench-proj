@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.venv/
+node_modules/
+dist/
+.ipynb_checkpoints/
