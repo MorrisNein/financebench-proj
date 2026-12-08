@@ -1,0 +1,39 @@
+# Based on practice 1. No model is selected on your behalf.
+[defaults]
+base_url = "${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}"
+api_key = "${OPENROUTER_API_KEY}"
+timeout_s = 120
+max_tokens = 1500
+temperature = 0.0
+bypass_proxy_cache = false
+
+[profiles.openrouter]
+description = "OpenRouter: model selected in .env"
+model = "${OPENROUTER_MODEL}"
+# Add named profiles here to keep separate generation parameters.
+# [profiles.my_model]
+# description = "My configuration"
+# model = "provider/model-id"
+# [profiles.my_model.extra_body]
+# reasoning = { effort = "low" }
+
+[profiles.university]
+description = "University API through isolated Fortinet VPN"
+base_url = "${UNIVERSITY_LLM_BASE_URL:-http://127.0.0.1:18081/v1}"
+api_key = "${UNIVERSITY_LLM_API_KEY}"
+model = "${UNIVERSITY_LLM_MODEL}"
+trust_env = false
+
+[profiles.university-qwen4]
+description = "University existing service: university-qwen4"
+base_url = "${UNIVERSITY_QWEN4_BASE_URL}"
+api_key = "${UNIVERSITY_QWEN4_API_KEY}"
+model = "${UNIVERSITY_QWEN4_MODEL}"
+trust_env = false
+
+[profiles.university-meno]
+description = "University existing service: university-meno"
+base_url = "${UNIVERSITY_MENO_BASE_URL}"
+api_key = "${UNIVERSITY_MENO_API_KEY}"
+model = "${UNIVERSITY_MENO_MODEL}"
+trust_env = false

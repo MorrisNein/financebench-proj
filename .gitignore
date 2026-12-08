@@ -4,3 +4,10 @@ __pycache__/
 node_modules/
 dist/
 .ipynb_checkpoints/
+notes/
+
+.env
+
+*.egg-info/
+
+runs/
