@@ -25,11 +25,14 @@ model = "${UNIVERSITY_LLM_MODEL}"
 trust_env = false
 
 [profiles.university-qwen4]
-description = "University existing service: university-qwen4"
+description = "University Qwen4-35B-A3B-FP8: thinking disabled"
 base_url = "${UNIVERSITY_QWEN4_BASE_URL}"
 api_key = "${UNIVERSITY_QWEN4_API_KEY}"
 model = "${UNIVERSITY_QWEN4_MODEL}"
 trust_env = false
+max_tokens = 2000
+bypass_proxy_cache = true
+extra_body = { chat_template_kwargs = { enable_thinking = false } }
 
 [profiles.university-meno]
 description = "University existing service: university-meno"
