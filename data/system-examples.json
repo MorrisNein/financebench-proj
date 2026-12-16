@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Cash flows",
+    "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Best Buy in FY2023?",
+    "document": null
+  },
+  {
+    "name": "Turnover",
+    "question": "What is the FY2019 fixed asset turnover ratio for Activision Blizzard? Fixed asset turnover ratio is defined as: FY2019 revenue / (average PP&E between FY2018 and FY2019). Round your answer to two decimal places. Base your judgments on the information provided primarily in the statement of income and the statement of financial position.",
+    "document": null
+  },
+  {
+    "name": "Missing evidence",
+    "question": "What Was AMCOR's Adjusted Non GAAP EBITDA for FY 2023",
+    "document": null
+  },
+  {
+    "name": "Selected release",
+    "question": "What Was AMCOR's Adjusted Non GAAP EBITDA for FY 2023",
+    "document": "AMCOR_2023Q4_EARNINGS"
+  }
+]

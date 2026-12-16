@@ -23,6 +23,9 @@ base_url = "${UNIVERSITY_LLM_BASE_URL:-http://127.0.0.1:18081/v1}"
 api_key = "${UNIVERSITY_LLM_API_KEY}"
 model = "${UNIVERSITY_LLM_MODEL}"
 trust_env = false
+max_tokens = 2000
+bypass_proxy_cache = true
+extra_body = { chat_template_kwargs = { enable_thinking = true } }
 
 [profiles.university-qwen4]
 description = "University Qwen4-35B-A3B-FP8: thinking disabled"

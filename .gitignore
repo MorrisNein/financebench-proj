@@ -13,3 +13,7 @@ notes/
 runs/
 
 supplementary_materials/
+
+/.agent-share/
+/reports/FinanceBench.pdf
+/reports/FinanceBench.pptx
